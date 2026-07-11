@@ -1,3 +1,17 @@
+# FIFA World Cup Analytics (2014-2022)
+
+A SQL portfolio project analyzing FIFA World Cup match data across three tournament editions (2014 Brazil, 2018 Russia, 2022 Qatar), covering match results, venues, attendance, referees, and team performance.
+
+**Status:** SQL analysis complete for 2014-2022. Power BI dashboard, player-level stats, and 2026 tournament data are in progress (see Roadmap below).
+
+## About the Dataset
+This dataset tracks World Cup match-level data including teams, scores, venues, attendance, referees, and tournament rounds across multiple World Cup editions.
+
+## Tools Used
+- PostgreSQL 18
+- pgAdmin
+- VS Code (SQLTools extension)
+
 ## Database Schema
 A single table `matches` with columns: `id` (surrogate primary key), `home_team`, `away_team`, `home_score`, `away_score`, `home_penalty`, `away_penalty`, `attendance`, `venue`, `round`, `match_date`, `referee`, `host`, `tournament_year`
 
